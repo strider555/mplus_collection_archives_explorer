@@ -149,7 +149,7 @@
       <div class="map-loading" id="loadingMsg">Loading map…</div>
       <div class="landsd-badge">地圖資料 © 地政總署 Lands Department</div>
     </div>
-    <div class="map-hint"><span class="hint-line">Zoom in to street level. Click a district or a pin to list its objects.</span><span class="hint-line"><span class="dot first" style="background:#4ecdc4"></span>Street 街道<span class="dot" style="background:#ff6b6b"></span>Building 建築物 — 50 located streets &amp; buildings are pinned; the rest appear in the panel only.</span><span class="hint-line">🖼️ Image preview available on M+ Collection</span></div>
+    <div class="map-hint"><span class="hint-line">Zoom in to street level. Click a district or a pin to list its objects.</span><span class="hint-line"><span class="dot first" style="background:#4ecdc4"></span>Street 街道<span class="dot" style="background:#ff6b6b"></span>Building 建築物 — 51 located streets &amp; buildings are pinned; the rest appear in the panel only.</span><span class="hint-line">🖼️ Image preview available on M+ Collection</span></div>
   </div>
   <aside class="sidebar" id="sidebar"></aside>
 </div>
@@ -555,11 +555,11 @@ function largestCentre(geom) {
 async function init() {
   const [geo, data, objects, pinsData, style, links, images] = await Promise.all([
     fetch('./data/hk_districts.json').then(r => r.json()),
-    fetch('./data/map-hk.json?v=7').then(r => r.json()),
-    fetch('./data/map-hk-objects.json?v=2').then(r => r.json()),
-    fetch('./data/map-hk-pins.json?v=6').then(r => r.json()),
+    fetch('./data/map-hk.json?v=8').then(r => r.json()),
+    fetch('./data/map-hk-objects.json?v=3').then(r => r.json()),
+    fetch('./data/map-hk-pins.json?v=7').then(r => r.json()),
     buildStyle(),
-    fetch('./data/mplus-links.json?v=2').then(r => r.json()).catch(() => ({})),
+    fetch('./data/mplus-links.json?v=3').then(r => r.json()).catch(() => ({})),
     fetch('./data/mplus-images.json?v=3').then(r => r.json()).catch(() => ({}))
   ]);
   hkData = data;

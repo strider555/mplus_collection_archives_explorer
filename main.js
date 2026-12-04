@@ -244,7 +244,7 @@ async function loadCreditsAndPatches() {
   } catch (e) { console.warn('archives not available'); }
 
   try {
-    const resp = await fetch('./data/mplus-links.json?v=2');
+    const resp = await fetch('./data/mplus-links.json?v=3');
     if (resp.ok) mplusLinks = await resp.json();
   } catch (e) { console.warn('mplus links not available'); }
 
